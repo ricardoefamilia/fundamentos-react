@@ -1,0 +1,20 @@
+.tabela-produtos {
+  width: 100%;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  border-collapse: collapse;
+  border-top-left-radius: 4px;
+}
+
+.tabela-produtos th,
+.tabela-produtos td {
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+}
+.tabela-produtos th {
+  background-color: #6a3190;
+  color: #fff;
+}
+.par{
+  background-color: #f4f4f4;
+}
